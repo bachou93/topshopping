@@ -1,5 +1,14 @@
 [
   {
+    "id": "kindle-paperwhite-2024",
+    "date": "2026-12-03",
+    "name": "Kindle Paperwhite 16 Go (modèle 2024)",
+    "pitch": "La liseuse qui fait lire tout le monde : écran 7 pouces sans reflet, étanche, et des milliers de livres dans la poche. Le cadeau parfait pour les fans de lecture.",
+    "tag": "📚 Cadeau de Noël",
+    "image": "img/kindle-paperwhite-2024.jpg",
+    "url": "https://www.amazon.fr/dp/B0CFPWLGF2?tag=topshoppingfr-21"
+  },
+  {
     "id": "instax-mini-12-menthe",
     "date": "2026-12-01",
     "name": "Fujifilm Instax Mini 12 – Appareil photo instantané (vert menthe)",
