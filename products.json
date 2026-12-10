@@ -1,5 +1,14 @@
 [
   {
+    "id": "bose-qc-ultra-2",
+    "date": "2026-12-10",
+    "name": "Bose QuietComfort Ultra (2e génération) – Casque sans fil à réduction de bruit, noir",
+    "pitch": "Le casque qui coupe tout le bruit : son immersif, réduction de bruit haut de gamme et jusqu'à 30 h d'autonomie. Le cadeau parfait pour les fans de musique.",
+    "tag": "🎧 High-tech",
+    "image": "img/bose-qc-ultra-2.jpg",
+    "url": "https://www.amazon.fr/dp/B0FDKR293G?tag=topshoppingfr-21"
+  },
+  {
     "id": "ninja-creami-nc300",
     "date": "2026-12-09",
     "name": "Ninja CREAMi NC300EU – Machine à glace et desserts glacés, 7 programmes (noir/argent, 1,4 L)",
