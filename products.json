@@ -1,5 +1,14 @@
 [
   {
+    "id": "airpods-pro-3",
+    "date": "2026-12-12",
+    "name": "Apple AirPods Pro 3 – écouteurs sans fil à réduction active du bruit",
+    "pitch": "Le cadeau high-tech qui fait l'unanimité : réduction active du bruit, son haute-fidélité, détection du rythme cardiaque et boîtier de charge USB-C.",
+    "tag": "🎧 High-tech",
+    "image": "img/airpods-pro-3.jpg",
+    "url": "https://www.amazon.fr/dp/B0FQF32239?tag=topshoppingfr-21"
+  },
+  {
     "id": "boxbollen-original",
     "date": "2026-12-11",
     "name": "Boxbollen Original – Balle de boxe avec bandeau réglable et appli",
