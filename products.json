@@ -1,5 +1,14 @@
 [
   {
+    "id": "fire-tv-stick-4k",
+    "date": "2026-12-19",
+    "name": "Amazon Fire TV Stick 4K (nouvelle génération)",
+    "pitch": "Le petit cadeau malin : tu le branches sur la télé et toutes tes applis de films et séries passent en 4K, avec la télécommande vocale.",
+    "tag": "📺 High-tech",
+    "image": "img/fire-tv-stick-4k.jpg",
+    "url": "https://www.amazon.fr/dp/B0GSH6FCBN?tag=topshoppingfr-21"
+  },
+  {
     "id": "flip7",
     "date": "2026-12-18",
     "name": "Catch Up Games – Flip 7, jeu de cartes (version française)",
