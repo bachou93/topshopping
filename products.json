@@ -169,5 +169,14 @@
     "tag": "🏎️ Jouets",
     "image": "img/lego-f1-mercedes.jpg",
     "url": "https://www.amazon.fr/dp/B0DHS9Y433?tag=topshoppingfr-21"
+  },
+  {
+    "id": "coque-cle-citroen-c4-picasso",
+    "date": "2026-11-19",
+    "name": "Coque de clé 3 boutons Jongo CE0523 – Citroën C4 Picasso / Grand Picasso / C5",
+    "pitch": "Boîtier de télécommande de rechange avec pile CR1620 incluse : on remet son circuit et sa lame dedans et la clé est comme neuve.",
+    "tag": "🚗 Auto",
+    "image": "img/coque-cle-citroen-c4-picasso.jpg",
+    "url": "https://www.amazon.fr/dp/B0718XWFX1?tag=topshoppingfr-21"
   }
 ]
