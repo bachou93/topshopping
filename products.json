@@ -1,5 +1,14 @@
 [
   {
+    "id": "murdoku",
+    "date": "2026-12-23",
+    "name": "Murdoku© l'original – 80 énigmes à résoudre pour démasquer le meurtrier (Manuel Garand, Albin Michel)",
+    "pitch": "Le livre de jeux de logique qui rend accro : place les suspects sur le plan comme au sudoku et démasque le coupable ! 80 enquêtes, des plus faciles aux plus corsées.",
+    "tag": "🕵️ Jeux & énigmes",
+    "image": "img/murdoku.jpg",
+    "url": "https://www.amazon.fr/dp/2226516689?tag=topshoppingfr-21"
+  },
+  {
     "id": "trio",
     "date": "2026-12-22",
     "name": "Cocktail Games / Asmodee – Trio, jeu de cartes (As d'Or 2024)",
