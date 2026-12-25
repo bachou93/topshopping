@@ -1,5 +1,14 @@
 [
   {
+    "id": "echo-dot-5",
+    "date": "2026-12-25",
+    "name": "Amazon Echo Dot (5e génération) – Enceinte connectée avec Alexa, Anthracite",
+    "pitch": "L'enceinte qui fait tout à la voix : musique, météo, réveil, minuteur en cuisine… Compacte, elle se pose partout, du salon à la table de nuit.",
+    "tag": "🔊 Maison connectée",
+    "image": "img/echo-dot-5.jpg",
+    "url": "https://www.amazon.fr/dp/B09B8X9RGM?tag=topshoppingfr-21"
+  },
+  {
     "id": "sony-wh1000xm6",
     "date": "2026-12-24",
     "name": "Sony WH-1000XM6 – Casque sans fil Bluetooth à réduction de bruit, noir",
